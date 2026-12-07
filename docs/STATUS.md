@@ -18,7 +18,7 @@
   - [x] #7 Unit/security tests (`node:test`, 21/21 passing) & GitHub Actions CI (Node 20 & 22)
   - [ ] #8 Live MCP client E2E verification (`scripts/smoke-live.mjs` ready; run `npm run test:live` with `APIFY_TOKEN` + desktop client check)
 - [ ] **M3: Phase 3 — OSS Release & Distribution** (#9, #10, #11)
-  - [ ] #9 Complete English `README.md` with client config & CiteBase/Apify links
+  - [x] #9 Complete English `README.md` with client config & CiteBase/Apify links
   - [ ] #10 Publish `japan-data-mcp@0.1.0` to npm + GitHub Release
   - [ ] #11 Register on Smithery / Glama / official MCP Registry
 

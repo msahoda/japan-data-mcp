@@ -1,8 +1,8 @@
 # Project Status — `japan-data-mcp`
 
 - **Repository**: `https://github.com/msahoda/japan-data-mcp`
-- **npm Package**: `japan-data-mcp` (planned `v0.1.0`)
-- **Current Phase**: **Phase 3 (M3: OSS Release & Distribution)** — M2 verified complete; ready for `npm publish` (#10) and directory registration (#11)
+- **npm Package**: `japan-data-mcp` (`v0.1.0` published on [npm](https://www.npmjs.com/package/japan-data-mcp))
+- **Current Phase**: **Phase 3 (M3: OSS Release & Distribution)** — `v0.1.0` published to npm & GitHub Release (`#10` complete); ready for directory registration (`#11`)
 
 ## Milestone Checklist
 
@@ -19,8 +19,8 @@
   - [x] #8 Live MCP client E2E verification (verified `LIVE_E2E_PASSED`: `filingsCount=1`, `eventsCount=1` via stdio MCP)
 - [ ] **M3: Phase 3 — OSS Release & Distribution** (#9, #10, #11)
   - [x] #9 Complete English `README.md` with client config & CiteBase/Apify links
-  - [ ] #10 Publish `japan-data-mcp@0.1.0` to npm + GitHub Release (`mcpName`, `prepublishOnly`, `npm pack` verified; awaiting `npm login` + `npm publish`)
-  - [ ] #11 Register on Smithery / Glama / official MCP Registry (`server.json`, `smithery.yaml`, `Dockerfile` ready; awaiting `#10` npm publish + submission)
+  - [x] #10 Publish `japan-data-mcp@0.1.0` to npm + GitHub Release (published `0.1.0`, `npx -y japan-data-mcp` verified, `v0.1.0` GitHub Release created)
+  - [ ] #11 Register on Smithery / Glama / official MCP Registry (`server.json`, `smithery.yaml`, `Dockerfile` ready; ready for submission now that `#10` is live)
 
 ## Operational Notes
 

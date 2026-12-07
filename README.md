@@ -1,5 +1,6 @@
 # japan-data-mcp
 
+[![npm version](https://img.shields.io/npm/v/japan-data-mcp.svg)](https://www.npmjs.com/package/japan-data-mcp)
 [![CI](https://github.com/msahoda/japan-data-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/msahoda/japan-data-mcp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg)](https://nodejs.org/)

@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-test
+.git
+.github
+.env
+.env.*
+tests
+scripts
+docs
+*.tgz
+*.log

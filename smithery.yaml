@@ -1,0 +1,35 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - apifyToken
+    properties:
+      apifyToken:
+        type: string
+        description: "Your Apify API token (sent strictly via Authorization: Bearer)."
+      edinetApiKey:
+        type: string
+        description: "Optional EDINET API v2 key override for Actor #1."
+      gbizinfoApiToken:
+        type: string
+        description: "Optional METI gBizINFO API token override for Actor #1."
+      timeoutSecs:
+        type: integer
+        default: 120
+        minimum: 1
+        maximum: 300
+        description: "Synchronous Apify Actor run timeout in seconds."
+  commandFunction: |-
+    (config) => {
+      const env = {};
+      if (config.apifyToken) env.APIFY_TOKEN = config.apifyToken;
+      if (config.edinetApiKey) env.EDINET_API_KEY = config.edinetApiKey;
+      if (config.gbizinfoApiToken) env.GBIZINFO_API_TOKEN = config.gbizinfoApiToken;
+      if (config.timeoutSecs !== undefined) env.APIFY_TIMEOUT_SECS = String(config.timeoutSecs);
+      return {
+        command: 'node',
+        args: ['dist/index.js'],
+        env
+      };
+    }

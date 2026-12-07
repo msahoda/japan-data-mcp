@@ -2,7 +2,7 @@
 
 - **Repository**: `https://github.com/msahoda/japan-data-mcp`
 - **npm Package**: `japan-data-mcp` (planned `v0.1.0`)
-- **Current Phase**: **Phase 2 (M2: Verification & Hardening)** — Unit/security tests & CI (#7) complete; live `APIFY_TOKEN` E2E verification (#8) ready via `npm run test:live`
+- **Current Phase**: **Phase 3 (M3: OSS Release & Distribution)** — Packaging & registry metadata (#10/#11 prep) ready; awaiting live `APIFY_TOKEN` E2E (#8) then `npm publish` (#10) and directory registration (#11)
 
 ## Milestone Checklist
 
@@ -19,8 +19,8 @@
   - [ ] #8 Live MCP client E2E verification (`scripts/smoke-live.mjs` ready; run `npm run test:live` with `APIFY_TOKEN` + desktop client check)
 - [ ] **M3: Phase 3 — OSS Release & Distribution** (#9, #10, #11)
   - [x] #9 Complete English `README.md` with client config & CiteBase/Apify links
-  - [ ] #10 Publish `japan-data-mcp@0.1.0` to npm + GitHub Release
-  - [ ] #11 Register on Smithery / Glama / official MCP Registry
+  - [ ] #10 Publish `japan-data-mcp@0.1.0` to npm + GitHub Release (`mcpName`, `prepublishOnly`, `npm pack` verified; awaiting `npm login` + `npm publish`)
+  - [ ] #11 Register on Smithery / Glama / official MCP Registry (`server.json`, `smithery.yaml`, `Dockerfile` ready; awaiting `#10` npm publish + submission)
 
 ## Operational Notes
 

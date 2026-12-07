@@ -1,0 +1,55 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.msahoda/japan-data-mcp",
+  "title": "Japan Public Data MCP",
+  "description": "Query Japanese EDINET filings, gBizINFO profiles, and municipal events in English JSON via Apify.",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/msahoda/japan-data-mcp",
+  "repository": {
+    "url": "https://github.com/msahoda/japan-data-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "japan-data-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Your Apify API token (sent strictly via Authorization: Bearer header).",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "EDINET_API_KEY",
+          "description": "Optional environment-only EDINET API v2 key override for Actor #1.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "GBIZINFO_API_TOKEN",
+          "description": "Optional environment-only METI gBizINFO API token override for Actor #1.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "APIFY_TIMEOUT_SECS",
+          "description": "Optional synchronous Apify Actor run timeout in seconds (1-300).",
+          "isRequired": false,
+          "isSecret": false,
+          "default": "120",
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

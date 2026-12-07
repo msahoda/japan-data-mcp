@@ -2,7 +2,7 @@
 
 - **Repository**: `https://github.com/msahoda/japan-data-mcp`
 - **npm Package**: `japan-data-mcp` (planned `v0.1.0`)
-- **Current Phase**: **Phase 1 (M1: Core MCP Server MVP)** — Complete; ready to begin **Phase 2 (M2: Verification & Hardening)**
+- **Current Phase**: **Phase 2 (M2: Verification & Hardening)** — Unit/security tests & CI (#7) complete; live `APIFY_TOKEN` E2E verification (#8) ready via `npm run test:live`
 
 ## Milestone Checklist
 
@@ -15,8 +15,8 @@
   - [x] #5 `search_jp_local_events` tool (Actor #4 `W2pdLebNU0u2IwJ0t`)
   - [x] #6 `list_jp_data_sources` static discovery tool
 - [ ] **M2: Phase 2 — Verification & Hardening** (#7, #8)
-  - [ ] #7 Unit/security tests (`node:test`) & GitHub Actions CI
-  - [ ] #8 Live MCP client E2E verification (MCP Inspector / Claude Desktop / Cursor / Antigravity)
+  - [x] #7 Unit/security tests (`node:test`, 21/21 passing) & GitHub Actions CI (Node 20 & 22)
+  - [ ] #8 Live MCP client E2E verification (`scripts/smoke-live.mjs` ready; run `npm run test:live` with `APIFY_TOKEN` + desktop client check)
 - [ ] **M3: Phase 3 — OSS Release & Distribution** (#9, #10, #11)
   - [ ] #9 Complete English `README.md` with client config & CiteBase/Apify links
   - [ ] #10 Publish `japan-data-mcp@0.1.0` to npm + GitHub Release
@@ -24,4 +24,5 @@
 
 ## Operational Notes
 
-- Before pushing `.github/workflows/ci.yml` in Phase 2 (#7), run `gh auth refresh -s workflow` so the GitHub CLI token has `workflow` scope.
+- GitHub Actions CI runs on Node 20 and 22 via `.github/workflows/ci.yml`.
+- Live E2E check (`#8`) requires an active `APIFY_TOKEN` (`$env:APIFY_TOKEN="..."; $env:NODE_OPTIONS="--use-system-ca"; npm.cmd run test:live`).

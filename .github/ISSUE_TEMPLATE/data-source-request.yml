@@ -1,0 +1,53 @@
+name: Data Source / MCP Tool Request
+description: Request a new Japanese public data API, official dataset, or field in japan-data-mcp.
+title: "[Data Source]: "
+labels: ["feat", "P2-normal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a new Japanese public data source or MCP tool!
+        Please share the official public data portal or API details below. Avoid pasting any API keys or tokens.
+  - type: input
+    id: data-source-name
+    attributes:
+      label: Target Japanese public data source
+      description: Name of the ministry, agency, municipality, or public API/dataset.
+      placeholder: e.g., e-Stat (Statistics Bureau of Japan), MLIT Real Estate Transaction API, J-Quants, BOJ Time-Series
+    validations:
+      required: true
+  - type: input
+    id: official-url
+    attributes:
+      label: Official portal / API documentation URL
+      description: Link to the official government/public dataset portal or API specification.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: access-type
+    attributes:
+      label: Access & license model
+      description: Is this data publicly accessible / open-licensed (e.g. CC BY 4.0, Government Standard Terms of Use)?
+      options:
+        - Open data / no API key required
+        - Free public API key required
+        - Unsure / needs investigation
+    validations:
+      required: true
+  - type: textarea
+    id: desired-fields
+    attributes:
+      label: Desired fields & English JSON output
+      description: Which fields, filters, or normalized English outputs would be most useful for AI agents?
+      placeholder: e.g., filter by prefecture/year, normalized English titles, numeric amounts in JPY, pagination/maxItems
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: AI agent use case
+      description: How do you plan to use this data from Claude Desktop, Cursor, Antigravity, or custom agents?
+      placeholder: e.g., comparing quarterly macro indicators alongside EDINET filings
+    validations:
+      required: true

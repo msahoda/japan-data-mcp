@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: GitHub Discussions (Q&A & Integration Examples)
+    url: https://github.com/msahoda/japan-data-mcp/discussions
+    about: Ask questions, share MCP client setups, or brainstorm Japanese public data integrations.
+  - name: CiteBase Japan IR
+    url: https://www.citebasedb.com/en/jp-ir
+    about: Browse structured shareholder return and IR profiles for 1,502 TSE Prime companies.

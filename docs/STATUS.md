@@ -24,6 +24,8 @@
   - [x] #9 Complete English `README.md` with client config & CiteBase/Apify links
   - [x] #10 Publish `japan-data-mcp@0.1.0` to npm + GitHub Release (published `0.1.0`, `npx -y japan-data-mcp` verified, `v0.1.0` GitHub Release created)
   - [x] #11 Register on MCP directories (Official MCP Registry `io.github.msahoda/japan-data-mcp` live via GitHub Actions OIDC; Glama verified at `https://glama.ai/mcp/servers/msahoda/japan-data-mcp` with `glama.json`; `smithery.yaml` & `Dockerfile` ready, Smithery deferred due to upstream `account.arcade.dev` Cloudflare/Ory CSRF 403)
+- [ ] **M4: Phase 4 — Post-MVP Expansion** (#12+)
+  - [x] #12 Enable GitHub Discussions, add `.github/ISSUE_TEMPLATE/data-source-request.yml`, and link from `README.md`
 
 ## Operational Notes
 

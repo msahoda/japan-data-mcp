@@ -256,6 +256,14 @@ Project governance & architecture documents:
 
 ---
 
+## Community & Data Source Requests
+
+- **Request a Japanese Data Source or MCP Tool**: [Open a Data Source Request](https://github.com/msahoda/japan-data-mcp/issues/new?template=data-source-request.yml)
+- **Questions & Integration Examples**: [GitHub Discussions](https://github.com/msahoda/japan-data-mcp/discussions)
+- **Bug Reports & Enhancements**: [GitHub Issues](https://github.com/msahoda/japan-data-mcp/issues)
+
+---
+
 ## Data Attribution & License
 
 - **Corporate Filings & Profiles**: Sourced from Japan's Financial Services Agency ([EDINET API v2](https://disclosure2.edinet-info.go.jp/)) and Ministry of Economy, Trade and Industry ([gBizINFO](https://info.gbiz.go.jp/)) via [`kur0.nek0/jp-company-filings-en`](https://apify.com/kur0.nek0/jp-company-filings-en).

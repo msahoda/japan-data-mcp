@@ -5,6 +5,7 @@ dist-test
 .github
 .env
 .env.*
+.mcpregistry_*
 tests
 scripts
 docs

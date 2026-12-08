@@ -9,6 +9,11 @@ A lightweight, open-source **Model Context Protocol (MCP)** server in TypeScript
 
 Powered by public [Apify](https://apify.com/) Actors using your own `APIFY_TOKEN` — zero server infrastructure or API proxy keys required.
 
+**Directory Listings**:
+- **npm**: [`japan-data-mcp`](https://www.npmjs.com/package/japan-data-mcp)
+- **Official MCP Registry**: [`io.github.msahoda/japan-data-mcp`](https://registry.modelcontextprotocol.io/v0.1/servers?search=japan-data-mcp)
+- **Glama**: [`msahoda/japan-data-mcp`](https://glama.ai/mcp/servers/msahoda/japan-data-mcp)
+
 ---
 
 ## Ecosystem & Backing Data Sources

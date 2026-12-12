@@ -26,6 +26,7 @@
   - [x] #11 Register on MCP directories (Official MCP Registry `io.github.msahoda/japan-data-mcp` live via GitHub Actions OIDC; Glama verified at `https://glama.ai/mcp/servers/msahoda/japan-data-mcp` with `glama.json`; `smithery.yaml` & `Dockerfile` ready, Smithery deferred due to upstream `account.arcade.dev` Cloudflare/Ory CSRF 403)
 - [ ] **M4: Phase 4 — Post-MVP Expansion** (#12+)
   - [x] #12 Enable GitHub Discussions, add `.github/ISSUE_TEMPLATE/data-source-request.yml`, and link from `README.md`
+  - [x] #13 Add explicit least-privilege `permissions: { contents: read }` to `.github/workflows/ci.yml`
 
 ## Operational Notes
 
